@@ -14,7 +14,8 @@
 |---|---|---|---|
 | 国内访问 | ❌ 需要代理 | ✅ | ✅ |
 | 多 Key 轮转 | ❌ 单 Key 用完就停 | ❌ 大部分不支持 | ✅ **3 Key 自动切换** |
-| 免费额度 | ❌ | ⚠️ 每天 5-30 次 | ✅ **每天 50 次** |
+| 新用户福利 | ❌ | ⚠️ 每天 5-30 次 | ✅ **注册即送 ¥10** |
+| 自建 API Key | — | ❌ | ✅ **自己创建管理** |
 | 协议兼容 | OpenAI | OpenAI | OpenAI + Anthropic |
 | 开源 | — | 部分 | ✅ **完全开源** |
 
@@ -22,9 +23,13 @@
 
 ## 快速开始
 
-### 1. 获取免费 API Key
+### 1. 注册账号 (送 ¥10)
 
-打开 [api.skillai.top](https://api.skillai.top) 注册，在控制台获取你的 Key。
+打开 [api.skillai.top](https://api.skillai.top) 注册, 新用户自动送 **¥10 余额**。
+
+### 2. 创建 API Key
+
+登录后在控制台 → API Keys → 新建 Key, 复制你的 Key。
 
 ### 2. 配置客户端
 
@@ -56,17 +61,16 @@ client = openai.OpenAI(
 
 ## 支持的模型
 
-| 模型 | 免费额度 | 付费价格 |
+| 模型 | 价格 (¥/百万token) | 说明 |
 |---|---|---|
-| deepseek-chat (V3) | 50次/天 | ¥1.2/百万token |
-| deepseek-reasoner (R1) | 50次/天 | ¥1.2/百万token |
-| deepseek-v4-pro | 30次/天 | ¥8.4/百万token |
-| deepseek-v4-flash | 50次/天 | ¥0.8/百万token |
-| gpt-4o-mini | 30次/天 | ¥1.5/百万token |
-| claude-haiku-4.5 | 20次/天 | ¥0.8/百万token |
-| claude-sonnet-4.6 | 10次/天 | ¥9/百万token |
+| deepseek-chat (V3) | ¥1.2 | DeepSeek 最新对话模型 |
+| deepseek-v4-flash | ¥0.8 | DeepSeek V4 快速版 |
+| deepseek-v4-pro | ¥8.4 | DeepSeek V4 专业版 |
+| deepseek-reasoner (R1) | ¥1.2 | DeepSeek 推理模型 |
+| gpt-4o-mini | ¥1.5 | OpenAI 轻量模型 |
+| claude-haiku-4.5 | ¥0.8 | Anthropic 入门模型 |
 
-> 💡 更多模型持续接入中
+> 💡 新用户注册送 **¥10** → 可调用 deepseek-chat 约 **800 万 token** → 够用一个月
 
 ---
 
@@ -112,11 +116,14 @@ npm install && npm start
 
 ## 常见问题
 
-**Q: 免费额度多久重置？**
-A: 每天 00:00 (北京时间) 重置。
+**Q: ¥10 能用多久？**
+A: 以 deepseek-chat 为例, ¥10 ≈ 800 万 token, 个人轻度使用够一个月。
 
-**Q: 免费和付费的区别？**
-A: 免费有次数限制和速率限制。付费不限次数、不限速率、优先响应。
+**Q: 余额用完怎么办？**
+A: 在线充值, 最低 ¥10 起。余额永久有效。
+
+**Q: 可以创建多个 API Key 吗？**
+A: 可以, 每个账号最多 5 个 Key。可以给不同项目用不同的 Key。
 
 **Q: 怎么确认服务是否正常？**
 A: 访问 [api.skillai.top/health](https://api.skillai.top/health) 查看实时状态。
